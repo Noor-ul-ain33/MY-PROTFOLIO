@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noor Ul Ain | Frontend Web Developer</title>
+  <meta
+    name="description"
+    content="Luxury futuristic portfolio of Noor Ul Ain, a frontend web developer creating modern, responsive, and elegant websites."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  >
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <p class="loader-text">Loading Noor Ul Ain's Portfolio</p>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <div class="page-bg">
+    <span class="bg-blob blob-one"></span>
+    <span class="bg-blob blob-two"></span>
+    <span class="bg-blob blob-three"></span>
+    <span class="grid-overlay"></span>
+  </div>
+
+  <nav class="navbar navbar-expand-lg fixed-top luxury-navbar" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand brand-mark" href="#home">Noor Ul Ain</a>
+      <button
+        class="navbar-toggler border-0 shadow-none"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarMenu"
+        aria-controls="navbarMenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero-section d-flex align-items-center" id="home">
+      <div class="container position-relative">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <div class="hero-content glass-panel reveal">
+              <span class="section-chip">
+                <i class="bi bi-stars"></i>
+                Premium Frontend Portfolio
+              </span>
+              <h1 class="hero-title">
+                Noor Ul Ain
+              </h1>
+              <h2 class="hero-subtitle">Frontend Web Developer</h2>
+              <p class="hero-text">
+                I create modern, responsive, and elegant websites using HTML5,
+                CSS3, JavaScript, Git &amp; GitHub.
+              </p>
+              <div class="d-flex flex-wrap gap-3 hero-actions">
+                <a class="btn luxury-btn primary-btn" href="#projects">View Projects</a>
+                <a class="btn luxury-btn secondary-btn" href="#contact">Contact Me</a>
+              </div>
+              <div class="hero-metrics row g-3">
+                <div class="col-sm-4">
+                  <div class="metric-card">
+                    <strong>2026</strong>
+                    <span>Modern Design Standard</span>
+                  </div>
+                </div>
+                <div class="col-sm-4">
+                  <div class="metric-card">
+                    <strong>100%</strong>
+                    <span>Responsive Approach</span>
+                  </div>
+                </div>
+                <div class="col-sm-4">
+                  <div class="metric-card">
+                    <strong>Premium</strong>
+                    <span>Elegant UI Focus</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-visual reveal">
+              <div class="visual-card glass-panel">
+                <div class="visual-badge">
+                  <i class="bi bi-lightning-charge-fill"></i>
+                  Available for Creative Projects
+                </div>
+                <div class="visual-orb"></div>
+                <div class="code-preview">
+                  <div class="code-top">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="code-lines">
+                    <p>&lt;developer name="Noor Ul Ain" /&gt;</p>
+                    <p>build( responsiveUI );</p>
+                    <p>design( premiumExperience );</p>
+                    <p>deploy( elegantSolutions );</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="about">
+      <div class="container">
+        <div class="section-heading text-center reveal">
+          <span class="section-chip">About</span>
+          <h2>Crafting Elegant Digital Experiences</h2>
+          <p>
+            I build polished websites with a strong focus on clean structure,
+            responsive layouts, refined visuals, and smooth user experience.
+          </p>
+        </div>
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7">
+            <div class="glass-panel info-panel reveal">
+              <h3>Professional Profile</h3>
+              <p>
+                I am Noor Ul Ain, a frontend web developer passionate about
+                building modern and elegant web experiences. My work combines
+                HTML5 semantic structure, CSS3 styling, Bootstrap 5 layouts,
+                and basic JavaScript interactions to create premium responsive
+                interfaces.
+              </p>
+              <p>
+                I also work with Git and GitHub for organized version control,
+                and I focus on responsive web design and modern UI design so
+                every project feels smooth, clean, and professional on every
+                device.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="glass-panel stack-panel reveal">
+              <h3>Core Expertise</h3>
+              <div class="tag-grid">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Basic JavaScript</span>
+                <span>Bootstrap 5</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Responsive Web Design</span>
+                <span>Modern UI Design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="skills">
+      <div class="container">
+        <div class="section-heading text-center reveal">
+          <span class="section-chip">Skills</span>
+          <h2>Technical Capabilities</h2>
+          <p>
+            A premium frontend skill set centered around clean code, responsive
+            layouts, and elegant design execution.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card skill-card reveal h-100">
+              <div class="card-body">
+                <div class="skill-icon"><i class="bi bi-filetype-html"></i></div>
+                <h3>HTML5</h3>
+                <p>Semantic structure for modern, accessible, and scalable web pages.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card skill-card reveal h-100">
+              <div class="card-body">
+                <div class="skill-icon"><i class="bi bi-filetype-css"></i></div>
+                <h3>CSS3</h3>
+                <p>Luxury styling, animations, layouts, and premium visual polish.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card skill-card reveal h-100">
+              <div class="card-body">
+                <div class="skill-icon"><i class="bi bi-filetype-js"></i></div>
+                <h3>JavaScript</h3>
+                <p>Basic interactivity, smooth effects, and engaging user experiences.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card skill-card reveal h-100">
+              <div class="card-body">
+                <div class="skill-icon"><i class="bi bi-bootstrap-fill"></i></div>
+                <h3>Bootstrap 5</h3>
+                <p>Fast responsive layouts using the grid system, cards, and navigation.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card skill-card reveal h-100">
+              <div class="card-body">
+                <div class="skill-icon"><i class="bi bi-git"></i></div>
+                <h3>Git</h3>
+                <p>Version control for reliable, organized, and professional workflows.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card skill-card reveal h-100">
+              <div class="card-body">
+                <div class="skill-icon"><i class="bi bi-github"></i></div>
+                <h3>GitHub</h3>
+                <p>Project hosting, code sharing, and portfolio-ready collaboration.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 mx-md-auto">
+            <article class="card skill-card reveal h-100">
+              <div class="card-body">
+                <div class="skill-icon"><i class="bi bi-phone"></i></div>
+                <h3>Responsive Design</h3>
+                <p>Fluid experiences optimized for mobile, tablet, laptop, and desktop.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="projects">
+      <div class="container">
+        <div class="section-heading text-center reveal">
+          <span class="section-chip">Projects</span>
+          <h2>Selected Work</h2>
+          <p>
+            A refined collection of responsive website concepts designed with a
+            modern, premium frontend approach.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <article class="card project-card reveal h-100">
+              <div class="card-body">
+                <span class="project-label">Featured Project</span>
+                <h3>Business Website</h3>
+                <p>
+                  A modern corporate website concept focused on credibility,
+                  elegant presentation, and conversion-driven user flow.
+                </p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="card project-card reveal h-100">
+              <div class="card-body">
+                <span class="project-label">Featured Project</span>
+                <h3>Restaurant Website</h3>
+                <p>
+                  A stylish restaurant experience with responsive menu layouts,
+                  premium visual storytelling, and engaging presentation.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="text-center mt-5 reveal">
+          <a
+            class="btn luxury-btn github-btn"
+            href="https://github.com/Noor-ul-ain33"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="bi bi-github me-2"></i>
+            View All Projects on GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+       
+      <section class="content-section" id="contact">
+  <div class="container">
+    <div class="section-heading text-center reveal">
+      <span class="section-chip">Contact</span>
+      <h2>Let's Build Something Elegant</h2>
+      <p>
+        Reach out for modern frontend websites, responsive UI projects, and
+        polished digital experiences.
+      </p>
+    </div>
+
+    <div class="row g-4 align-items-stretch">
+
+      <!-- LEFT INFO -->
+      <div class="col-lg-5">
+        <div class="glass-panel contact-details reveal h-100">
+
+          <h3>Contact Information</h3>
+
+          <div class="contact-item">
+            <i class="bi bi-envelope-fill"></i>
+            <div>
+              <span>Email</span>
+              <a href="mailto:Noorulain6670@gmail.com">Noorulain6670@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="bi bi-telephone-fill"></i>
+            <div>
+              <span>Phone</span>
+              <a href="tel:03152836840">03152836840</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="bi bi-github"></i>
+            <div>
+              <span>GitHub</span>
+              <a href="https://github.com/Noor-ul-ain33" target="_blank">
+                github.com/Noor-ul-ain33
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- RIGHT FORM (FIXED) -->
+      <div class="col-lg-7">
+        <div class="glass-panel contact-form-wrap reveal h-100">
+
+          <h3>Send a Message</h3>
+
+          <form class="row g-4"
+            action="https://formspree.io/f/mnjwdzjoye"
+            method="POST">
+
+            <div class="col-md-6">
+              <input class="form-control luxury-input"
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                required>
+            </div>
+
+            <div class="col-md-6">
+              <input class="form-control luxury-input"
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required>
+            </div>
+
+            <div class="col-12">
+              <input class="form-control luxury-input"
+                type="text"
+                name="subject"
+                placeholder="Subject">
+            </div>
+
+            <div class="col-12">
+              <textarea class="form-control luxury-input"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your website idea"
+                required></textarea>
+            </div>
+
+            <div class="col-12">
+              <button class="btn luxury-btn primary-btn" type="submit">
+                Send Message
+              </button>
+            </div>
+
+          </form>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+                    
+  <footer class="site-footer">
+    <div class="container text-center">
+      <p>Designed &amp; Developed by Noor Ul Ain</p>
+    </div>
+  </footer>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+  <script src="script.js"></script>
+</body>
+</html>
